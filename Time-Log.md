@@ -6,9 +6,9 @@
 **Total: 2 hours**
 
 ### Date: 6/2/25
-10 mins - Watch CV intro video from Crash Course
+15 mins - Watch CV intro video from Crash Course
 
 15 mins - Create Grey Scale code using Gemini
 
 
-# Summer Total: 
+# Summer Total: 2.5 hours
