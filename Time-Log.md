@@ -2,8 +2,13 @@
 
 ### Date: 5/30/25
 2 hours - Meeting
+
 **Total: 2 hours**
 
 ### Date: 6/2/25
 10 mins - Watch CV intro video from Crash Course
+
 15 mins - Create Grey Scale code using Gemini
+
+
+# Summer Total: 
