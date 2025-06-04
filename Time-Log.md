@@ -10,5 +10,9 @@
 
 15 mins - Create Grey Scale code using Gemini
 
+### Date: 6/3/25
+30 mins - Read Article: Realtime Sign Language Recognition Using 
+Computer Vision and AI
 
-# Summer Total: 2.5 hours
+
+# Summer Total: 3 hours
