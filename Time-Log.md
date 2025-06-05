@@ -12,5 +12,7 @@
 30 mins - Read Article: Realtime Sign Language Recognition Using 
 Computer Vision and AI
 
+### Date: 6/4/25
+1 hour - Meeting
 
-# Summer Total: 3 hours
+# Summer Total: 4 hours
