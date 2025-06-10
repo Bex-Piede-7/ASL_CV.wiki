@@ -15,4 +15,7 @@ Computer Vision and AI
 ### Date: 6/4/25
 1 hour - Meeting
 
-# Summer Total: 4 hours
+### Date: 6/9/25
+1 hour - Trying Kaggle Code
+
+# Summer Total: 5 hours
