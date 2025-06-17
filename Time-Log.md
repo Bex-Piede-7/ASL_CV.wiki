@@ -35,4 +35,11 @@ Computer Vision and AI
 
 **Total:** 2.5 hours
 
-# Summer Total: 9.5 hours
+### Date 6/17/25
+1 hour - Analyze Letter Inaccuracies (See Excel Sheet)
+
+0.5 hours - Copying and running code to modify
+
+**Total:** 1.5 hours
+
+# Summer Total: 9.5 hours + 1.5 hours
