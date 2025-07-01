@@ -42,4 +42,9 @@ Computer Vision and AI
 
 **Total:** 1.5 hours
 
-# Summer Total: 9.5 hours + 1.5 hours
+### Date: 7/1/25
+0.5 hours - Reading about Logistic Regression
+
+**Total:** __ 
+
+# Summer Total: 11 hours + __
