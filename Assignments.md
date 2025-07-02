@@ -3,9 +3,15 @@
 
 recreate code and annotate
 
-### Assignment From: 6/18/25
-Add this piece of code
+### Assignment From: 7/2/25
+1. Add this piece of code
 
-for i in range(len(y_test)-1):
-    if y_test[i] != y_pred[i]:
-        print(y_test[i],y_pred[i])
+ for i in range(len(y_test)-1):
+     if y_test[i] != y_pred[i]:
+         print(y_test[i],y_pred[i])
+
+ to find out which letters are most likely to be confused with which letters
+
+2. Additionally, read about multinomial linear regression. 
+
+3. K-Means on subclusters (i.e., break down the cluster with 'p' in it into subclusters) 
