@@ -45,6 +45,11 @@ Computer Vision and AI
 ### Date: 7/1/25
 0.5 hours - Reading about Logistic Regression
 
-**Total:** __ 
+**Total:** 0.5 hours 
 
-# Summer Total: 11 hours + __
+### Date: 7/2/25
+2 hours - Meeting
+
+**Total:** __
+
+# Summer Total: 11.5 hours + __
