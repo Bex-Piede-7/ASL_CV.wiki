@@ -50,6 +50,11 @@ Computer Vision and AI
 ### Date: 7/2/25
 2 hours - Meeting
 
+**Total:** 2 hours
+
+### Date: 7/7/25
+0.5 hours - Reading on Multinomial LR & K-Means Clustering
+
 **Total:** __
 
-# Summer Total: 11.5 hours + __
+# Summer Total: 13.5 hours + __
