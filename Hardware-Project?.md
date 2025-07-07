@@ -1,0 +1,1 @@
+Maybe we should try building this? https://www.instructables.com/AI-Powered-Hand-Sign-Recognition-System-1/
