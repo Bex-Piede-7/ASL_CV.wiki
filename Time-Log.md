@@ -60,6 +60,16 @@ Computer Vision and AI
 ### Date: 7/8/25
 2 hours - Meeting
 
+**Total:** 2 hours
+
+### Date: 7/10/25
+2 hours - Getting the CNN code to run (Turns out I just needed to reload the data each time)
+
+**Total:** 2 hours
+
+### Date: 7/11/25
+1 hour - Working on logistic Regression model
+
 **Total:** __
 
-# Summer Total: 14 hours + __
+# Summer Total: 18 hours + __
