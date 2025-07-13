@@ -68,8 +68,13 @@ Computer Vision and AI
 **Total:** 2 hours
 
 ### Date: 7/11/25
-1 hour - Working on logistic Regression model
+1.5 hours - Working on logistic Regression model
 
-**Total:** __
+**Total:** 1.5
 
-# Summer Total: 18 hours + __
+### Date: 7/12/25
+1.5 hours - Getting the environment setup and coding other supervised algorthms
+
+**Total:** 1.5 hours
+
+# Summer Total: 21 hours
