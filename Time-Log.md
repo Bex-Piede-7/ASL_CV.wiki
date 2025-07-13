@@ -76,5 +76,3 @@ Computer Vision and AI
 1.5 hours - Getting the environment setup and coding other supervised algorthms
 
 **Total:** 1.5 hours
-
-# Summer Total: 21 hours
