@@ -76,3 +76,8 @@ Computer Vision and AI
 1.5 hours - Getting the environment setup and coding other supervised algorthms
 
 **Total:** 1.5 hours
+
+### Date: 7/13/25
+1 hour - Reading about CV -- I can post notes somewhere... maybe
+
+**Total:** 1 hour
