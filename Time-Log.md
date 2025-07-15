@@ -1,3 +1,5 @@
+# Summer Time Total: 26 hours
+
 ### Date: 5/30/25
 2 hours - Meeting
 
