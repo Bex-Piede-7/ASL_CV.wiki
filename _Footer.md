@@ -1,1 +1,0 @@
-# Summer Time Total: 22 hours
