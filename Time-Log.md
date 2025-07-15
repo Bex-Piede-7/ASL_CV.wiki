@@ -81,3 +81,10 @@ Computer Vision and AI
 1 hour - Reading about CV -- I can post notes somewhere... maybe
 
 **Total:** 1 hour
+
+### Date: 7/14/25
+2 hours - Reading about CV -- Expanding on previous notes... They're all handwritten... I will not be posting them lol
+
+2 hours - 
+
+**Total:** 4 hours
