@@ -1,11 +1,16 @@
 # Summer Time Total: 26 hours
 
+### Date: 7/15/25     Total: 4 hours
+0.5 hour - Researching what types stuff is out there
+
+0.5 hours - Learning and Taking Notes
+
 ### Date: 7/14/25     Total: 4 hours
 2.5 hours - Reading about CV -- Expanding on previous notes... They're all handwritten... I will not be posting them lol
 
 0.5 hours - Getting the original Kaggle Code we worked on to load all the libraries. I need the data to see if it will run :)
 
-1 hour - 
+1 hour - Looking for places to get more data (handshapes)
 
 ### Date: 7/13/25     Total: 1 hour
 1 hour - Reading about CV -- I can post notes somewhere... maybe
