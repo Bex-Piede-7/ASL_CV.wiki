@@ -1,7 +1,10 @@
-# Summer Time Total: 27 hours + __
+# Summer Time Total: 28 hours + __
 
-### Date 7/16/25     Total: __
-_ hours - Meeting
+### Date: 7/17/25     Total: __
+
+
+### Date: 7/16/25     Total: 1
+1 hours - Meeting
 
 ### Date: 7/15/25     Total: 1 hours
 0.5 hour - Researching what types stuff is out there
