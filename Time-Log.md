@@ -1,6 +1,8 @@
 # Summer Time Total: 28 hours + __
 
 ### Date: 7/17/25     Total: __
+1 hour - Researching Python Courses
+
 
 
 ### Date: 7/16/25     Total: 1
