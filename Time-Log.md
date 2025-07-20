@@ -1,7 +1,12 @@
-# Summer Time Total: 36 hours
+# Summer Time Total: 38 hours
+
+### Date: 7/19/25     Total: 2 hours
+2 hours - Coding with pandas - Project 3
 
 ### Date: 7/18/25     Total: 4 hours
-4 hours - Learning to code with pandas
+3 hours - Coding with pandas - Project 2
+
+1 hour - Basic coding with Python - Project 1
 
 ### Date: 7/17/25     Total: 4
 1 hour - Researching Python Courses
