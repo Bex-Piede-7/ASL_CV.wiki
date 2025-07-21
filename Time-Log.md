@@ -1,4 +1,9 @@
-# Summer Time Total: 38 hours
+# Summer Time Total: 38 hours + __
+
+### Date: 7/20/25     Total: __
+0.5 hours - Watch video
+
+0.5 hours - Finishing Project 3
 
 ### Date: 7/19/25     Total: 2 hours
 2 hours - Coding with pandas - Project 3
