@@ -1,9 +1,11 @@
-# Summer Time Total: 38 hours + __
+# Summer Time Total: 41 hours
 
-### Date: 7/20/25     Total: __
+### Date: 7/20/25     Total: 3
 0.5 hours - Watch video
 
-0.5 hours - Finishing Project 3
+1 hours - Finishing Project 3
+
+1.5 hour - Starting Project 4 (Image Manipulation using NumPy)
 
 ### Date: 7/19/25     Total: 2 hours
 2 hours - Coding with pandas - Project 3
