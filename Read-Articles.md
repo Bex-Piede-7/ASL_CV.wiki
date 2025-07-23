@@ -15,3 +15,4 @@ Computer Vision and AI](https://github.com/user-attachments/files/20585097/Artic
 [Kaggle - Construction](https://www.kaggle.com/datasets/danrasband/asl-alphabet-test?select=N)
 
 [Kaggle - Face](https://www.kaggle.com/datasets/debashishsau/aslamerican-sign-language-aplhabet-dataset)
+
