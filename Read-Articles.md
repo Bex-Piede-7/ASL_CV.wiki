@@ -8,7 +8,7 @@ Computer Vision and AI](https://github.com/user-attachments/files/20585097/Artic
 
 [Microsoft Videos](https://microsoft.github.io/data-for-society/dataset?d=MS-ASL-American-Sign-Language-Dataset#overview)
 
-[Kaggle](https://www.kaggle.com/datasets/grassknoted/asl-alphabet)
+[Kaggle - Amazing](https://www.kaggle.com/datasets/grassknoted/asl-alphabet)
 
 [Kaggle - Synthetic](https://www.kaggle.com/datasets/lexset/synthetic-asl-alphabet)
 
