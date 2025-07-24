@@ -1,4 +1,9 @@
-# Summer Time Total: 41 hours
+# Summer Time Total: 41 hours + __
+
+### Date: 7/23/25     Total: __
+1 hour - Meeting
+
+0.5 hours - Uploading Code & Organizing Files
 
 ### Date: 7/20/25     Total: 3
 0.5 hours - Watch video
