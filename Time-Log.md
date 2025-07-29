@@ -1,4 +1,8 @@
-# Summer Time Total: 47 hours
+# Summer Time Total: 47 hours + __
+
+### Date: 7/29/25     Total: __
+1 hour - Meeting
+
 ### Date: 7/28/25     Total: 3
 1.5 hours - Working on CNN
 1.5 hours - Notes
