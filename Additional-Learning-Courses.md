@@ -2,13 +2,14 @@
 1. ~pandas~
 2. NumPy
 3. Matplotlib
-4. Seaborn (?)
-5. Plotly
-6. Scikit-learn
-7. SciPy
-8. TensorFlow / Keras / PyTorch
-9. NLTK
-10. spaCy
+4. SciPy
+5. Scikit-learn
+6. TensorFlow / Keras / PyTorch
+7. NLTK
+8. spaCy
+9. Seaborn
+10. Plotly
+
 
 # Python Couses
 
