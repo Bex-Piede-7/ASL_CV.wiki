@@ -1,14 +1,15 @@
 # Libraries to Learn
 1. ~pandas~
-2. NumPy
-3. Matplotlib
-4. SciPy
-5. Scikit-learn
-6. TensorFlow / Keras / PyTorch
-7. NLTK
-8. spaCy
-9. Seaborn
-10. Plotly
+2. ~NumPy~
+3. ~Matplotlib~
+4. ~SymPy~
+5. SciPy
+6. Scikit-learn
+7. TensorFlow / Keras / PyTorch
+8. NLTK
+9. spaCy
+10. Seaborn
+11. Plotly
 
 
 # Python Couses
