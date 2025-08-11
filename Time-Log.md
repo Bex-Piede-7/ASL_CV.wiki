@@ -1,4 +1,4 @@
-# Summer Time Total: 53 hours
+# Summer Time Total: 56 hours
 
 ### Date: 8/11/25     Total: 3
 3 hours - Watching tutorial videos on sklearn and tensorflow
