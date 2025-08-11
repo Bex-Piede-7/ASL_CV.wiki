@@ -1,5 +1,13 @@
 # Summer Time Total: 53 hours
 
+### Date: 8/11/25     Total: 3
+3 hours - Watching tutorial videos on sklearn and tensorflow
+1. [Python Machine Learning for Dummies: Scikit-Learn Tutorial for Beginners](https://youtu.be/SW0YGA9d8y8?si=J_9GFpVq_A0Q-fTT)
+2. [Machine Learning Pipelines in Python: Step-by-Step Guide with Scikit-Learn](https://youtu.be/777Qb0gHuJU?si=V-FJst7OkwuMxelv)
+3. [LSTM Time Series Forecasting with TensorFlow & Python - Step-by-Step Tutorial](https://youtu.be/94PlBzgeq90?si=-Adi7FyQJjljg2xA)
+4. [Hyperparameter Tuning in Python: Boost Model Accuracy with Scikit-learn](https://youtu.be/JJpVCJGg7Z8?si=39IygZZ9CFuAzzPn)
+
+[text](url)
 ### Date: 8/5/25     Total: 1
 1 hour - Starting Project 7
 
