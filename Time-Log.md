@@ -7,7 +7,6 @@
 3. [LSTM Time Series Forecasting with TensorFlow & Python - Step-by-Step Tutorial](https://youtu.be/94PlBzgeq90?si=-Adi7FyQJjljg2xA)
 4. [Hyperparameter Tuning in Python: Boost Model Accuracy with Scikit-learn](https://youtu.be/JJpVCJGg7Z8?si=39IygZZ9CFuAzzPn)
 
-[text](url)
 ### Date: 8/5/25     Total: 1
 1 hour - Starting Project 7
 
