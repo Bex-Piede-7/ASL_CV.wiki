@@ -1,4 +1,10 @@
-# Summer Time Total: 50 hours
+# Summer Time Total: 53 hours
+
+### Date: 8/5/25     Total: 1
+1 hour - Starting Project 7
+
+### Date: 8/4/25     Total: 2
+2 hours - Project 6
 
 ### Date: 8/3/25     Total: 2
 1 hour - Meeting
