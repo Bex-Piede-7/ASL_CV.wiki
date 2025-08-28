@@ -1,7 +1,7 @@
 # Summer Time Total: 57.5 hours
 
 ### Date = 8/28/25     Total: 1.5
-1.5 hours - Working on Project 6 focusing on SciPy and Matplotlib
+1.5 hours - Working on Project 7 focusing on SciPy and Matplotlib
 
 ### Date: 8/11/25     Total: 3
 3 hours - Watching tutorial videos on sklearn and tensorflow
