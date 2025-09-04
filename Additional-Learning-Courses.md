@@ -3,7 +3,7 @@
 2. ~NumPy~
 3. ~Matplotlib~
 4. ~SymPy~
-5. SciPy
+5. ~SciPy~
 6. Scikit-learn
 7. TensorFlow / Keras / PyTorch
 8. NLTK
