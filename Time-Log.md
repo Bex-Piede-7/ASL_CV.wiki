@@ -13,25 +13,26 @@
 3. [LSTM Time Series Forecasting with TensorFlow & Python - Step-by-Step Tutorial](https://youtu.be/94PlBzgeq90?si=-Adi7FyQJjljg2xA)
 4. [Hyperparameter Tuning in Python: Boost Model Accuracy with Scikit-learn](https://youtu.be/JJpVCJGg7Z8?si=39IygZZ9CFuAzzPn)
 
-### Date: 8/5/25     Total: 1
+### Date: 8/5/25     Total: 1 hour
 1 hour - Starting Project 7
 
-### Date: 8/4/25     Total: 2
+### Date: 8/4/25     Total: 2 hours
 2 hours - Project 6
 
-### Date: 8/3/25     Total: 2
+### Date: 8/3/25     Total: 2 hours
 1 hour - Meeting
 
-1 hour - Finishing Project 5
+1 hour - Finishing Project 5 hours
 
-### Date: 7/29/25     Total: 1
+### Date: 7/29/25     Total: 1 hour
 1 hour - Meeting
 
-### Date: 7/28/25     Total: 3
+### Date: 7/28/25     Total: 3 hours
 1.5 hours - Working on CNN
+
 1.5 hours - Notes
 
-### Date: 7/23/25     Total: 3
+### Date: 7/23/25     Total: 3 hours
 1 hour - Meeting
 
 0.5 hours - Uploading Code & Organizing Files
@@ -53,15 +54,15 @@
 
 1 hour - Basic coding with Python - Project 1
 
-### Date: 7/17/25     Total: 4
+### Date: 7/17/25     Total: 4 hours
 1 hour - Researching Python Courses
 
 3 hours - Working on coding by hand
 
-### Date: 7/16/25     Total: 1
+### Date: 7/16/25     Total: 1 hour
 1 hours - Meeting
 
-### Date: 7/15/25     Total: 1 hours
+### Date: 7/15/25     Total: 1 hour
 0.5 hour - Researching what types stuff is out there
 
 0.5 hours - Learning and Taking Notes
