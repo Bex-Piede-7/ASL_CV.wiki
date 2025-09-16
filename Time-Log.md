@@ -1,4 +1,4 @@
-# Summer Time Total: 57.5 hours
+# Summer Time Total: 59 hours
 
 ### Date: 9/4/25     Total: 1.5
 1.5 hours - Working through Project 8 focusing on sklearn
